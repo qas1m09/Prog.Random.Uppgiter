@@ -1,0 +1,7 @@
+C:\Users\muqa09001\Documents\Prog\Prog.Random.Uppgiter\Inlämning4\Inlämning4\bin\Debug\Inlämning4.exe.config
+C:\Users\muqa09001\Documents\Prog\Prog.Random.Uppgiter\Inlämning4\Inlämning4\bin\Debug\Inlämning4.exe
+C:\Users\muqa09001\Documents\Prog\Prog.Random.Uppgiter\Inlämning4\Inlämning4\bin\Debug\Inlämning4.pdb
+C:\Users\muqa09001\Documents\Prog\Prog.Random.Uppgiter\Inlämning4\Inlämning4\obj\Debug\Inlämning4.csproj.AssemblyReference.cache
+C:\Users\muqa09001\Documents\Prog\Prog.Random.Uppgiter\Inlämning4\Inlämning4\obj\Debug\Inlämning4.csproj.CoreCompileInputs.cache
+C:\Users\muqa09001\Documents\Prog\Prog.Random.Uppgiter\Inlämning4\Inlämning4\obj\Debug\Inlämning4.exe
+C:\Users\muqa09001\Documents\Prog\Prog.Random.Uppgiter\Inlämning4\Inlämning4\obj\Debug\Inlämning4.pdb
