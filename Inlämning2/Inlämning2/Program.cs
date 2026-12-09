@@ -9,7 +9,7 @@ class Program
         string[] färger = { "Röd", "Blå", "Grön", "Gul",
         "Svart", "Vit", "Rosa", "Lila", "Orange", "Brun" };
 
-        Console.Write("Hur många färger vill du slumpa? ");
+        Console.Write("Hur många färger vill du slumpa? Du får max välja 10: ");
         int antal = int.Parse(Console.ReadLine());
 
         for (int i = 0; i < antal; i++)
